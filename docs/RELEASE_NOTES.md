@@ -1,21 +1,23 @@
 ## 中文
 
-### 新功能
+### 改进
 
-- 每个站点都可以单独设置 User-Agent、添加 HTTPS 请求头和手动导入 Cookie。
+- 重做 macOS 桌面端页面，统一侧边栏、页头、搜索框、筛选菜单、卡片与操作按钮样式。
+- 优化发现、收藏、下载、历史、订阅、排行榜、全部站点和应用设置等页面的桌面布局。
 
 ### 修复
 
-- 修复 iOS 打开 91 视频等站点时，完成原站验证后仍无法重新读取内容的问题。
-- 修复 SWAG 短视频在原生播放器中可能一直停在首帧或无法起播的问题。
+- 修复发现页切页时内容短暂横向错位、加载完成后才恢复正常的问题。
+- 修复顶部搜索与设置组件未右对齐，以及“查看全部”按钮样式不统一的问题。
 
 ## English
 
-### New
+### Improvements
 
-- Each site now has settings for a custom User-Agent, HTTPS request headers, and manual cookie import.
+- Reworked the macOS desktop pages with consistent sidebars, page headers, search fields, filter menus, cards, and action buttons.
+- Improved the desktop layouts for Discover, Favorites, Downloads, History, Subscriptions, Rankings, All Sites, and Settings.
 
 ### Fixes
 
-- Fixed an issue on iOS where content from sites such as 91porn could still fail to load after completing site verification.
-- Fixed SWAG short videos getting stuck on the first frame or failing to start in the native player.
+- Fixed a temporary horizontal layout shift on Discover that corrected itself after loading.
+- Fixed the top search and settings controls not being right-aligned, and unified the style of action buttons such as View All.
